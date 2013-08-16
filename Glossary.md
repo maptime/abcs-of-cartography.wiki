@@ -1,9 +1,9 @@
-[[api]],
+* [[api]],
 [[archipeligo]],
 [[aspect]],
 [[atlas]]
 
-[[bathymetry]],
+* [[bathymetry]],
 [[buffer]]
 
 [[cad]],
@@ -150,7 +150,7 @@
 [[X marks the spot]],
 [[X/Y]]
 
-[[yield]
+[[yield]]
 
 [[Zenith]],
 [[zoom]]
