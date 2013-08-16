@@ -1,4 +1,4 @@
-A is for [[Atlas]]
+Ideas for [[A]]
 
 B is for borders!
 
