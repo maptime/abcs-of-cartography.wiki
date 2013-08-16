@@ -1,9 +1,9 @@
-[[api]]
-[[archipeligo]]
-[[aspect]]
+[[api]],
+[[archipeligo]],
+[[aspect]],
 [[atlas]]
 
-[[bathymetry]]
+[[bathymetry]],
 [[buffer]]
 
 [[cad]]
