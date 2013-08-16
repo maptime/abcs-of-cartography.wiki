@@ -1,3 +1,3 @@
-A is for Atlas
+A is for [[Atlas]]
 
 B is for borders!
