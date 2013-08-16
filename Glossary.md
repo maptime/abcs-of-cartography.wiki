@@ -1,23 +1,7 @@
 Ideas for [[A]]
 
-[[B]] is for borders!
+Ideas for [[T]]
 
-[[C]] is for [[Contour]]
+B is for borders!
 
-[[D]]
-
-[[E]]
-
-[[F]]
-
-[[G]]
-
-[[H]]
-
-[[I]]
-
-[[J]]
-
-[[K]]
-
-[[L]]
+C is for [[Contour]]
