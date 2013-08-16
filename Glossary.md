@@ -1,3 +1,3 @@
 A is for Atlas
 
-B is for ... 
+B is for borders!
