@@ -6,7 +6,7 @@
 * [[bathymetry]],
 [[buffer]]
 
-[[cad]],
+* [[cad]],
 [[cadastre: property map]],
 [[CartoCSS]],
 [[CartoCSS]],
@@ -23,7 +23,7 @@
 [[coordinates]],
 [[critical cartography]]
 
-[[datum]],
+* [[datum]],
 [[dem (digital elevation model)]],
 [[diagram/diagramatic]],
 [[direction]],
@@ -33,13 +33,13 @@
 [[dymaxion]],
 [[dynamic]]
 
-[[edge]],
+* [[edge]],
 [[elevation]],
 [[equator]]
 
-[[field]]
+* [[field]]
 
-[[geocode]],
+* [[geocode]],
 [[geography]],
 [[geoid]],
 [[geojson]],
@@ -52,21 +52,21 @@
 [[grass]],
 [[graticule]]
 
-[[heatmap]],
+* [[heatmap]],
 [[hemisphere]],
 [[Herodotus]],
 [[hill shade]],
 [[hipsography]]
 
-[[isopleth]]
+* [[isopleth]]
 
-[[join]],
+* [[join]],
 [[json]]
 
-[[key]],
+* [[key]],
 [[kml]]
 
-[[labeling]],
+* [[labeling]],
 [[Labels]],
 [[landmark]],
 [[latitude]],
@@ -79,7 +79,7 @@
 [[live]],
 [[longitude]]
 
-[[MapBox]],
+* [[MapBox]],
 [[MapQuest]],
 [[markdown]],
 [[mecca]],
@@ -87,17 +87,17 @@
 [[mercator]],
 [[meridian]]
 
-[[nation]],
+* [[nation]],
 [[navigation]],
 [[node]],
 [[nolli]],
 [[null island]]
 
-[[open street map]],
+* [[open street map]],
 [[orientation]],
 [[orthrorectification]]
 
-[[parcel]],
+* [[parcel]],
 [[plane]],
 [[point]],
 [[politics]],
@@ -107,14 +107,14 @@
 [[propaganda]],
 [[psychogeography]]
 
-[[QGIS]],
+* [[QGIS]],
 [[query]]
 
-[[raster]],
+* [[raster]],
 [[repo]],
 [[routing]]
 
-[[sanborn]],
+* [[sanborn]],
 [[satellite]],
 [[scale]],
 [[schematic]],
@@ -126,7 +126,7 @@
 [[survey]],
 [[symbol]]
 
-[[theodolite]],
+* [[theodolite]],
 [[tile]],
 [[Tilemill]],
 [[tissot's indicatrix]],
@@ -135,22 +135,22 @@
 [[topology]],
 [[triangulation]]
 
-[[underground]],
+* [[underground]],
 [[urban]],
 [[UTF-8]],
 [[UTM]]
 
-[[vector]],
+* [[vector]],
 [[voronoi]]
 
-[[Wayfinding]],
+* [[Wayfinding]],
 [[wiki]],
 [[world]]
 
-[[X marks the spot]],
+* [[X marks the spot]],
 [[X/Y]]
 
-[[yield]]
+* [[yield]]
 
-[[Zenith]],
+* [[Zenith]],
 [[zoom]]
