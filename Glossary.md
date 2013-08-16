@@ -6,151 +6,151 @@
 [[bathymetry]],
 [[buffer]]
 
-[[cad]]
-[[cadastre: property map]]
-[[CartoCSS]]
-[[CartoCSS]]
-[[cartodb]]
-[[cartogram]]
-[[cartographer]]
-[[censorship]]
-[[centroid]]
-[[chart (star chart)]]
-[[choropleth]]
-[[climate]]
-[[commit]]
-[[compass]]
-[[coordinates]]
+[[cad]],
+[[cadastre: property map]],
+[[CartoCSS]],
+[[CartoCSS]],
+[[cartodb]],
+[[cartogram]],
+[[cartographer]],
+[[censorship]],
+[[centroid]],
+[[chart (star chart)]],
+[[choropleth]],
+[[climate]],
+[[commit]],
+[[compass]],
+[[coordinates]],
 [[critical cartography]]
 
-[[datum]]
-[[dem (digital elevation model)]]
-[[diagram/diagramatic]]
-[[direction]]
-[[distortion]]
-[[dotmap]]
-[[dragons]]
-[[dymaxion]]
+[[datum]],
+[[dem (digital elevation model)]],
+[[diagram/diagramatic]],
+[[direction]],
+[[distortion]],
+[[dotmap]],
+[[dragons]],
+[[dymaxion]],
 [[dynamic]]
 
-[[edge]]
-[[elevation]]
+[[edge]],
+[[elevation]],
 [[equator]]
 
 [[field]]
 
-[[geocode]]
-[[geography]]
-[[geoid]]
-[[geojson]]
-[[geolayers]]
-[[geomorphology]]
-[[geotag]]
-[[GIS]]
-[[google fusion table]]
-[[grade]]
-[[grass]]
+[[geocode]],
+[[geography]],
+[[geoid]],
+[[geojson]],
+[[geolayers]],
+[[geomorphology]],
+[[geotag]],
+[[GIS]],
+[[google fusion table]],
+[[grade]],
+[[grass]],
 [[graticule]]
 
-[[heatmap]]
-[[hemisphere]]
-[[Herodotus]]
-[[hill shade]]
+[[heatmap]],
+[[hemisphere]],
+[[Herodotus]],
+[[hill shade]],
 [[hipsography]]
 
 [[isopleth]]
 
-[[join]]
+[[join]],
 [[json]]
 
-[[key]]
+[[key]],
 [[kml]]
 
-[[labeling]]
-[[Labels]]
-[[landmark]]
-[[latitude]]
-[[layers]]
-[[Leaflet]]
-[[legend]]
-[[LIDAR]]
-[[life]]
-[[line]]
-[[live]]
+[[labeling]],
+[[Labels]],
+[[landmark]],
+[[latitude]],
+[[layers]],
+[[Leaflet]],
+[[legend]],
+[[LIDAR]],
+[[life]],
+[[line]],
+[[live]],
 [[longitude]]
 
-[[MapBox]]
-[[MapQuest]]
-[[markdown]]
-[[mecca]]
-[[mental map]]
-[[mercator]]
+[[MapBox]],
+[[MapQuest]],
+[[markdown]],
+[[mecca]],
+[[mental map]],
+[[mercator]],
 [[meridian]]
 
-[[nation]]
-[[navigation]]
-[[node]]
-[[nolli]]
+[[nation]],
+[[navigation]],
+[[node]],
+[[nolli]],
 [[null island]]
 
-[[open street map]]
-[[orientation]]
+[[open street map]],
+[[orientation]],
 [[orthrorectification]]
 
-[[parcel]]
-[[plane]]
-[[point]]
-[[politics]]
-[[polygon]]
-[[postgis]]
-[[projection]]
-[[propaganda]]
+[[parcel]],
+[[plane]],
+[[point]],
+[[politics]],
+[[polygon]],
+[[postgis]],
+[[projection]],
+[[propaganda]],
 [[psychogeography]]
 
-[[QGIS]]
+[[QGIS]],
 [[query]]
 
-[[raster]]
-[[repo]]
+[[raster]],
+[[repo]],
 [[routing]]
 
-[[sanborn]]
-[[satellite]]
-[[scale]]
-[[schematic]]
-[[sensing]]
-[[shapefile]]
-[[simplification]]
-[[slippy map]]
-[[spatial]]
-[[survey]]
+[[sanborn]],
+[[satellite]],
+[[scale]],
+[[schematic]],
+[[sensing]],
+[[shapefile]],
+[[simplification]],
+[[slippy map]],
+[[spatial]],
+[[survey]],
 [[symbol]]
 
-[[theodolite]]
-[[tile]]
-[[Tilemill]]
-[[tissot's indicatrix]]
-[[topography]]
-[[topojson]]
-[[topology]]
+[[theodolite]],
+[[tile]],
+[[Tilemill]],
+[[tissot's indicatrix]],
+[[topography]],
+[[topojson]],
+[[topology]],
 [[triangulation]]
 
-[[underground]]
-[[urban]]
-[[UTF-8]]
+[[underground]],
+[[urban]],
+[[UTF-8]],
 [[UTM]]
 
-[[vector]]
+[[vector]],
 [[voronoi]]
 
-[[Wayfinding]]
-[[wiki]]
+[[Wayfinding]],
+[[wiki]],
 [[world]]
 
-[[X marks the spot]]
+[[X marks the spot]],
 [[X/Y]]
 
-Y???
+[[yield]
 
-[[Zenith]]
+[[Zenith]],
 [[zoom]]
