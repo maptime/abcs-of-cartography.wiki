@@ -55,7 +55,7 @@
 * [[heatmap]],
 [[hemisphere]],
 [[Herodotus]],
-[[hill shade]],
+[[hillshade]],
 [[hipsography]]
 
 * [[isopleth]]
