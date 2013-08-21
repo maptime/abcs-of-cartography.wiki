@@ -134,6 +134,7 @@
 [[topojson]],
 [[topology]],
 [[triangulation]]
+[[Triangulated Irregular Network (TIN)]]
 
 * [[underground]],
 [[urban]],
