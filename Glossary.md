@@ -37,7 +37,8 @@
 [[elevation]],
 [[equator]]
 
-* [[field]]
+* [[field]],
+[[four-color problem]]
 
 * [[geocode]],
 [[geography]],
