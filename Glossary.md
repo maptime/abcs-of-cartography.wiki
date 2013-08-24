@@ -100,6 +100,7 @@
 
 * [[parcel]],
 [[plane]],
+[[plat]],
 [[point]],
 [[politics]],
 [[polygon]],
