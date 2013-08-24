@@ -40,7 +40,8 @@
 * [[field]],
 [[four-color problem]]
 
-* [[geocode]],
+* [[gazetteer]], 
+[[geocode]],
 [[geography]],
 [[geoid]],
 [[geojson]],
