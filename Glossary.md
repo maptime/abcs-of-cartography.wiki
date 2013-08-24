@@ -149,6 +149,7 @@
 
 * [[Wayfinding]],
 [[wiki]],
+[[windrose]],
 [[world]]
 
 * [[X marks the spot]],
