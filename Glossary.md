@@ -113,7 +113,8 @@
 
 * [[raster]],
 [[repo]],
-[[routing]]
+[[routing]],
+[[R-tree]]
 
 * [[sanborn]],
 [[satellite]],
