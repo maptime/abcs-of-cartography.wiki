@@ -48,6 +48,7 @@
 [[geotag]],
 [[GIS]],
 [[google fusion table]],
+[[GPS]],
 [[grade]],
 [[grass]],
 [[graticule]]
