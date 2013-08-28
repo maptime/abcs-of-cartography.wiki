@@ -35,7 +35,8 @@
 
 * [[edge]],
 [[elevation]],
-[[equator]]
+[[equator]],
+[[extent]]
 
 * [[field]],
 [[four-color problem]]
