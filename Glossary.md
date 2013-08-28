@@ -1,3 +1,5 @@
+Looking for other sources to use ? Also check [http://gis.stackexchange.com/](http://gis.stackexchange.com/) 's tag pageoften gives a nice brief description of a term that used as a tag for a question. For example, [geojson](http://gis.stackexchange.com/questions/tagged/geojson) and [its more descriptive page](http://gis.stackexchange.com/tags/geojson/info)
+
 * [[api]],
 [[archipeligo]],
 [[aspect]],
@@ -8,7 +10,6 @@
 
 * [[cad]],
 [[cadastre: property map]],
-[[CartoCSS]],
 [[CartoCSS]],
 [[cartodb]],
 [[cartogram]],
@@ -116,7 +117,7 @@
 [[query]]
 
 * [[raster]],
-[[repo]],
+[[repo]], - short for repository, it is a digital place where your project, managed by git, is stored. 
 [[routing]],
 [[R-tree]]
 
