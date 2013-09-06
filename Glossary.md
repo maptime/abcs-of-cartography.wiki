@@ -2,6 +2,8 @@ Looking for other sources to use ? Also check [http://gis.stackexchange.com/](ht
 
 ### Warning! Only one person can edit a wiki page at a time! If you are making changes to this Glossary page, save your work often in case someone else tries to save changes to the page while you are working!
 
+Want to help fill in the glossary? Click on one of the red links below and start adding content!
+
 * [[api]],
 [[archipeligo]],
 [[aspect]],
