@@ -68,8 +68,8 @@ Want to help fill in the glossary? Click on one of the red links below and start
 [[hillshade]],
 [[hypsography]]
 
-* [[isopleth]],
-[[integer degree confluence]]
+* [[integer degree confluence]],
+[[isopleth]]
 
 * [[join]],
 [[json]]
