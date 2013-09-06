@@ -27,6 +27,7 @@ Want to help fill in the glossary? Click on one of the red links below and start
 [[compass]],
 [[coordinates]],
 [[critical cartography]]
+[[counter-mapping]]
 
 * [[datum]],
 [[dem (digital elevation model)]],
