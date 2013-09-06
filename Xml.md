@@ -1,1 +1,1 @@
-an acronym for extensible markup language
+XML is an acronym for extensible markup language.  XML is a family of formats for representing data and documents. An example of XML formats that are relevant in this context is KML.
