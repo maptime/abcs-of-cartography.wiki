@@ -5,7 +5,7 @@ Perhaps also relevant is Google's geocoding standards as expressed in JSON:
 https://developers.google.com/maps/documentation/geocoding/#JSON
 
 including this example output:
-{
+`{
    "results" : [
       {
          "address_components" : [
@@ -67,4 +67,4 @@ including this example output:
       }
    ],
    "status" : "OK"
-}
+}`
