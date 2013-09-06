@@ -66,9 +66,10 @@ Want to help fill in the glossary? Click on one of the red links below and start
 [[hemisphere]],
 [[Herodotus]],
 [[hillshade]],
-[[hipsography]]
+[[hypsography]]
 
-* [[isopleth]]
+* [[isopleth]],
+[[integer degree confluence]]
 
 * [[join]],
 [[json]]
