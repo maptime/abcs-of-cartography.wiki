@@ -1,4 +1,4 @@
-For people on the earth's surface, some places seem very high up (mountains!) and others very low (ocean trenches!). We can quantify this by measuring the elevation of a location above or below the sea level. 
+For people on the earth's surface, some places seem very high up (mountains!) and others very low (ocean trenches!). We can quantify this by measuring the elevation of locations above or below the sea level. 
 
 **Hypsography is the systematic study of these elevations.**
 
