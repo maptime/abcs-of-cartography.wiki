@@ -1,6 +1,6 @@
 Looking for other sources to use ? Also check [http://gis.stackexchange.com/](http://gis.stackexchange.com/) 's tag pageoften gives a nice brief description of a term that used as a tag for a question. For example, [geojson](http://gis.stackexchange.com/questions/tagged/geojson) and [its more descriptive page](http://gis.stackexchange.com/tags/geojson/info)
 
-## Warning! Only one person can edit a wiki page at a time! If you are making changes to this Glossary page, save your work often in case someone else tries to save changes to the page while you are working!
+### Warning! Only one person can edit a wiki page at a time! If you are making changes to this Glossary page, save your work often in case someone else tries to save changes to the page while you are working!
 
 * [[api]],
 [[archipeligo]],
