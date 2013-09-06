@@ -1,0 +1,3 @@
+A geoid is the "true physical figure of the Earth," or the shape that the surface of the ocean would take if only influenced by gravity and rotation. Since the the gravitational influence on the ocean is not uniform across the globe (because of varying density of matter), the geoid is a highly irregular shape. The geoid is not the 'reference ellipsoid.' The reference ellipsoid is a perfect mathematical ellipsoid; it is an idealized abstraction of the shape of the Earth.
+
+![Earth's Gravity Field Anomolies](http://upload.wikimedia.org/wikipedia/commons/5/56/Geoids_sm.jpg)
