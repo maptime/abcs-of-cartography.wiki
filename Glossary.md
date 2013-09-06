@@ -157,7 +157,7 @@ Looking for other sources to use ? Also check [http://gis.stackexchange.com/](ht
 [[world]]
 
 * [[X marks the spot]],
-[[X/Y]]
+[[X/Y]], [[XML]]
 
 * [[yield]]
 
