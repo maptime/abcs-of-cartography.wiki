@@ -1,0 +1,1 @@
+KML is a specific type of [[XML]].
