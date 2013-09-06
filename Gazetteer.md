@@ -1,0 +1,1 @@
+A collection of place names. Typical gazetteers include a place name, and a coordinate. Better gazetteers also include a category of type of place (lake, town, city, neighborhood, etc). Useful in labeling maps. 
