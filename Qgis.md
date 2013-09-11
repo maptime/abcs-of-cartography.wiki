@@ -1,0 +1,1 @@
+QGIS is short for [Quantum GIS](http://www.qgis.org/), an open source application for viewing, composing, and editing digital map data.  
