@@ -1,0 +1,1 @@
+API stands for Application Programming Interface.  An API provides a standard way for computer programs to interact with a given application, software component, website, or other automated system.
