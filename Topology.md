@@ -1,0 +1,1 @@
+How things connect to each other.  Size doesn't matter!  Nor does exact shape:  you can stretch and squish all  you want without changing topology, as long as you don't tear or fill in holes.
