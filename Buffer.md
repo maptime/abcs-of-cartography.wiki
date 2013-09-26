@@ -1,0 +1,1 @@
+Digital Memory used as an intermediary between a data producer and a data consumer.  For example a map may be rendered into a buffer and only displayed once the rendering is complete, to avoid flickering.  This technique is called double buffering, because two buffers are swapped back and force between rendering and display.
