@@ -1,0 +1,1 @@
+[A data management web service provided by Google.](http://gis.stackexchange.com/tags/google-fusion-tables/info)
