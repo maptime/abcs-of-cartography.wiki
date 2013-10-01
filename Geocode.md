@@ -1,0 +1,1 @@
+[A GIS operation for converting street addresses into spatial data that can be displayed as features on a map, usually by referencing address information from a street segment data layer.](http://en.wikipedia.org/wiki/Geocoding)
