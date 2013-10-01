@@ -1,0 +1,1 @@
+[Geodetic systems or geodetic data are used in geodesy, navigation, surveying by cartographers and satellite navigation systems to translate positions indicated on their products to their real position on earth. The systems are needed because the earth is an imperfect ellipsoid.](http://en.wikipedia.org/wiki/Geodetic_datum)
