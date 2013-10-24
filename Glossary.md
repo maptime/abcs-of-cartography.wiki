@@ -144,6 +144,7 @@ Want to help fill in the glossary? Click on one of the red links below and start
 [[tile]],
 [[Tilemill]],
 [[tissot's indicatrix]],
+[[thematic map]],
 [[topography]],
 [[topojson]],
 [[topology]],
