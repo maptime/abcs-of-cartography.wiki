@@ -1,0 +1,1 @@
+PostGIS is an extension for the PostgreSQL object-relational database that adds support for geographic objects.
