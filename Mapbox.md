@@ -1,0 +1,1 @@
+[MapBox (mapbox.com) is a company that creates different tools for styling and deploying maps as well as providing services for hosting maps. Many of these tools use OpenStreetMap data and involve large open-source efforts and MapBox is also a main contributor to the Mapnik renderer project. MapBox is supported by Development Seed.](http://wiki.openstreetmap.org/wiki/MapBox)
