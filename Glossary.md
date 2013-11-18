@@ -124,7 +124,7 @@ Want to help fill in the glossary? Click on one of the red links below and start
 [[query]]
 
 * [[raster]],
-[[repo]], - short for repository, it is a digital place where your project, managed by git, is stored.
+[[repo]],
 [[reference map]], 
 [[routing]],
 [[R-tree]]
