@@ -1,0 +1,1 @@
+Sanborn Maps is an American publisher of historical and current maps of U.S. cities and towns that were initially created to estimate fire insurance liabilities. The company's maps are frequently used for preservation and restoration efforts. [source](http://en.wikipedia.org/wiki/Sanborn_Maps)
