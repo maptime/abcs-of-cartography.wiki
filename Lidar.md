@@ -1,0 +1,1 @@
+LIDAR (Light Detection and Ranging or Laser Imaging, Detection and Ranging) is an active optical remote sensing technology that measures properties of scattered light to find range and/or other information of a distant target. [source](http://gis.stackexchange.com/questions/tagged/lidar)
