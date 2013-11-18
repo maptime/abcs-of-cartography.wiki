@@ -1,0 +1,1 @@
+short for repository, it is a digital place where your project, managed by git, is stored.
