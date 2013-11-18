@@ -1,0 +1,1 @@
+CartoDB is a Software as a Service (SaaS) cloud computing platform that provides GIS and web mapping tools in the browser. CartoDB users can use the Vizzuality provided platform or can deploy their own instance of the open source software. [source]http://en.wikipedia.org/wiki/CartoDB)
