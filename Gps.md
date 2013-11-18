@@ -1,0 +1,1 @@
+GPS is a space-based satellite navigation system that provides location and time information. [source](http://gis.stackexchange.com/questions/tagged/gps)
