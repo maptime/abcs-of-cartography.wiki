@@ -1,0 +1,1 @@
+Computer-aided design (CAD),also known as computer-aided drafting (CAD) or computer-aided design and drafting (CADD), is the use of computer systems to assist in the creation, modification, analysis, or optimization of a design. [source](http://gis.stackexchange.com/questions/tagged/cad)
