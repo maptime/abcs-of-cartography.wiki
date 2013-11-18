@@ -1,0 +1,1 @@
+MapQuest is an American free online web mapping service owned by AOL. It was the predecessor to Google Maps.
