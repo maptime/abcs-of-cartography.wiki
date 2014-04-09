@@ -1,0 +1,1 @@
+The compass direction that a topographic slope faces. Typically, values are measured from the north in a clockwise direction, and will range from 0° to 360°. Aspect data can be combined with slope data to produce a hillshade effect, which can be helpful in cartography for illustrating terrain.
