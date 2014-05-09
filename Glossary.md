@@ -75,7 +75,8 @@ Want to help fill in the glossary? Click on one of the red links below and start
 [[json]]
 
 * [[key]],
-[[kml]]
+[[kml]],
+[[kriging]]
 
 * [[labeling]],
 [[Labels]],
@@ -93,6 +94,7 @@ Want to help fill in the glossary? Click on one of the red links below and start
 * [[MapBox]],
 [[MapQuest]],
 [[markdown]],
+[[MAUP]],
 [[mecca]],
 [[mental map]],
 [[mercator]],
