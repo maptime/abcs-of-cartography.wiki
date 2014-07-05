@@ -1,0 +1,3 @@
+a line on a map connecting points having equal incidence of a specified meteorological feature.
+A geographical isopleth is used for contour lines that depict a variable which cannot be measured at a point, but which instead must be calculated from data collected over an area. An example is population density, which can be calculated by dividing the population of a census district by the surface area of that district. Each calculated value is presumed to be the value of the variable at the centre of the area, and isopleths can then be drawn by a process of interpolation. 
+The idea of an isopleth map can be compared with that of a choropleth map.
