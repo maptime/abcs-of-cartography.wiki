@@ -5,7 +5,7 @@ Looking for other sources to use ? Also check [http://gis.stackexchange.com/](ht
 Want to help fill in the glossary? Click on one of the red links below and start adding content!
 
 * [[api]],
-[[archipeligo]],
+[[archipelago]],
 [[aspect]],
 [[atlas]]
 
